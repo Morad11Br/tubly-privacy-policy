@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tubly Downloader — Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #6750A4;
+      --primary-light: #EADDFF;
+      --surface: #FFFBFE;
+      --on-surface: #1C1B1F;
+      --on-surface-variant: #49454F;
+      --outline: #79747E;
+      --outline-light: #CAC4D0;
+      --error: #B3261E;
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--surface);
+      color: var(--on-surface);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    header .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 16px;
+      margin-bottom: 16px;
+    }
+
+    header .icon svg { width: 36px; height: 36px; fill: #fff; }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      margin-top: 8px;
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    .meta {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+      padding: 20px 24px;
+      background: var(--primary-light);
+      border-radius: 12px;
+      font-size: 0.875rem;
+      color: var(--primary);
+    }
+
+    .meta span { display: flex; align-items: center; gap: 6px; }
+
+    .meta svg { width: 16px; height: 16px; fill: var(--primary); flex-shrink: 0; }
+
+    .intro {
+      font-size: 1.05rem;
+      color: var(--on-surface-variant);
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--outline-light);
+    }
+
+    section { margin-bottom: 40px; }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary-light);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 50%;
+      font-size: 0.8rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 12px; color: var(--on-surface-variant); }
+
+    ul, ol {
+      padding-left: 24px;
+      margin-bottom: 12px;
+      color: var(--on-surface-variant);
+    }
+
+    li { margin-bottom: 6px; }
+
+    .card {
+      background: #F7F2FA;
+      border-left: 4px solid var(--primary);
+      border-radius: 0 8px 8px 0;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+
+    .card.warning {
+      background: #FFF4F4;
+      border-left-color: var(--error);
+    }
+
+    .card p { margin: 0; color: var(--on-surface); font-size: 0.95rem; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 0.9rem;
+    }
+
+    th {
+      background: var(--primary);
+      color: #fff;
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    th:first-child { border-radius: 8px 0 0 0; }
+    th:last-child  { border-radius: 0 8px 0 0; }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--outline-light);
+      color: var(--on-surface-variant);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+    tr:nth-child(even) td { background: #F7F2FA; }
+
+    .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+
+    .badge.local   { background: #E6F4EA; color: #2E7D32; }
+    .badge.device  { background: #E3F2FD; color: #1565C0; }
+    .badge.none    { background: #F3E5F5; color: #6A1B9A; }
+
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      background: #F4EFF4;
+      border-top: 1px solid var(--outline-light);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 0.85rem;
+      color: var(--on-surface-variant);
+    }
+
+    footer strong { color: var(--primary); }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5rem; }
+      main { padding: 32px 16px 60px; }
+      table { font-size: 0.82rem; }
+      .meta { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="icon">
+    <svg viewBox="0 0 24 24"><path d="M17 1H7C5.9 1 5 1.9 5 3v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-2-2-2zm-5 20c-.83 0-1.5-.67-1.5-1.5S11.17 18 12 18s1.5.67 1.5 1.5S12.83 21 12 21zm5-4H7V4h10v13z"/></svg>
+  </div>
+  <h1>Tubly Downloader</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<main>
+
+  <div class="meta">
+    <span>
+      <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-.23c0-.62.28-1.2.76-1.58C7.47 15.82 9.64 15 12 15s4.53.82 6.24 2.19c.48.38.76.97.76 1.58V19z"/></svg>
+      Developer: Tubly Downloader Team
+    </span>
+    <span>
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-0.8 1.3z"/></svg>
+      Effective Date: June 9, 2026
+    </span>
+    <span>
+      <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 4l5 2.18V11c0 3.5-2.33 6.79-5 7.93-2.67-1.14-5-4.43-5-7.93V7.18L12 5z"/></svg>
+      Platform: Android
+    </span>
+  </div>
+
+  <p class="intro">
+    Thank you for using <strong>Tubly Downloader</strong>. This Privacy Policy explains how the app
+    handles your information. Tubly Downloader itself does not collect or transmit your personal data
+    to us. However, the app displays ads powered by <strong>AppLovin MAX</strong>, which may collect
+    certain device information for ad serving and measurement purposes as described in Section 6.
+  </p>
+
+  <!-- 1 -->
+  <section>
+    <h2><span class="num">1</span> Information We Do Not Collect</h2>
+    <p>Tubly Downloader <strong>itself</strong> does <strong>not</strong> collect, store remotely, or transmit:</p>
+    <ul>
+      <li>Your name, email address, or any account credentials</li>
+      <li>Device identifiers or IP addresses (by us)</li>
+      <li>Usage analytics, crash reports, or telemetry (by us)</li>
+      <li>URLs or media titles you download</li>
+      <li>Any browsing or search history</li>
+    </ul>
+    <div class="card">
+      <p>There are no analytics SDKs (e.g. Firebase, Crashlytics, Mixpanel) integrated by us. However, the AppLovin MAX advertising SDK may independently collect certain data — see Section 6.</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section>
+    <h2><span class="num">2</span> Data Stored Locally on Your Device</h2>
+    <p>The app stores the following data <strong>only on your device</strong> and never transmits it:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Data</th>
+          <th>Where stored</th>
+          <th>Purpose</th>
+          <th>Scope</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Download history (title, URL, file path, date)</td>
+          <td>SQLite database (app private storage)</td>
+          <td>Show past downloads in the History screen</td>
+          <td><span class="badge local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>App settings (download path, language preference)</td>
+          <td>SharedPreferences (app private storage)</td>
+          <td>Remember your chosen preferences</td>
+          <td><span class="badge local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Cookies imported by you (e.g. cookies.txt)</td>
+          <td>App documents directory, per domain</td>
+          <td>Authenticate with sites that require login for downloads</td>
+          <td><span class="badge local">Local only</span></td>
+        </tr>
+        <tr>
+          <td>Downloaded media files</td>
+          <td>/storage/emulated/0/Download (or your chosen folder)</td>
+          <td>Save the video/audio you requested</td>
+          <td><span class="badge device">Device storage</span></td>
+        </tr>
+        <tr>
+          <td>yt-dlp binary (auto-updated)</td>
+          <td>App private storage</td>
+          <td>Power the download engine</td>
+          <td><span class="badge none">No user data</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>You can clear all locally stored app data at any time via <strong>Android Settings → Apps → Tubly Downloader → Clear Data</strong>.</p>
+  </section>
+
+  <!-- 3 -->
+  <section>
+    <h2><span class="num">3</span> Permissions Explained</h2>
+    <p>The app requests the following Android permissions:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Why it is needed</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>MANAGE_EXTERNAL_STORAGE</code></td>
+          <td>Save downloaded files to your Downloads folder so other apps (gallery, file manager) can access them.</td>
+        </tr>
+        <tr>
+          <td><code>INTERNET</code></td>
+          <td>Fetch video metadata and download media from the URLs you provide.</td>
+        </tr>
+        <tr>
+          <td><code>READ_MEDIA_VIDEO</code> / <code>READ_MEDIA_AUDIO</code></td>
+          <td>Scan newly saved files so they appear in Android's media library immediately.</td>
+        </tr>
+        <tr>
+          <td><code>FOREGROUND_SERVICE</code></td>
+          <td>Keep downloads running when the app is in the background without being killed by Android.</td>
+        </tr>
+        <tr>
+          <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+          <td>Resume any interrupted downloads after a device restart.</td>
+        </tr>
+        <tr>
+          <td><code>POST_NOTIFICATIONS</code></td>
+          <td>Show download progress and completion notifications.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>No permission is used to collect or transmit your personal information.</p>
+  </section>
+
+  <!-- 4 -->
+  <section>
+    <h2><span class="num">4</span> Network Activity</h2>
+    <p>The app makes outbound network requests <strong>only in response to your explicit actions</strong>:</p>
+    <ul>
+      <li>Connecting to the URL you paste or type to retrieve video metadata and download content.</li>
+      <li>Checking for a newer version of the yt-dlp engine on GitHub Releases and downloading it if available. No user data is sent in this request.</li>
+    </ul>
+    <p>No background beacons, analytics pings, or advertising calls are made.</p>
+  </section>
+
+  <!-- 5 -->
+  <section>
+    <h2><span class="num">5</span> Cookies</h2>
+    <p>
+      Tubly Downloader supports importing a <code>cookies.txt</code> file (Netscape format) that you
+      export from your own browser. These cookies are stored locally in the app's private documents
+      directory, separated by domain. They are passed directly to the yt-dlp download engine to
+      authenticate with websites — they are never uploaded to any server controlled by us.
+    </p>
+    <div class="card warning">
+      <p><strong>Note:</strong> Clearing the app's data or uninstalling the app permanently deletes all imported cookies from your device.</p>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section>
+    <h2><span class="num">6</span> Advertising (AppLovin MAX)</h2>
+    <p>
+      Tubly Downloader uses <strong>AppLovin MAX</strong> to display ads, including App Open ads,
+      Interstitial ads, Rewarded ads, and Native ads. AppLovin MAX is an advertising mediation
+      platform operated by AppLovin Corporation.
+    </p>
+    <p>To serve and measure ads, AppLovin MAX may collect:</p>
+    <ul>
+      <li>Advertising ID (Google Advertising ID / GAID) and device identifiers</li>
+      <li>IP address and approximate location (country / region)</li>
+      <li>Device make, model, OS version, and screen size</li>
+      <li>App usage signals (ad impressions, clicks, interaction timing)</li>
+      <li>Network connection type (Wi-Fi, cellular)</li>
+    </ul>
+    <p>
+      This data is collected and processed by AppLovin Corporation under their own privacy policy.
+      We do not receive or control this data. AppLovin may share it with their advertising partners
+      for ad targeting, frequency capping, fraud prevention, and measurement.
+    </p>
+    <div class="card warning">
+      <p>
+        <strong>Your ad choices:</strong> You can limit ad personalization at any time via
+        <strong>Android Settings → Google → Ads → Delete advertising ID</strong> or by enabling
+        "Opt out of Ads Personalization." AppLovin also honors opt-out signals from the device.
+      </p>
+    </div>
+    <p style="margin-top:12px;">
+      For full details, see the
+      <a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">AppLovin Privacy Policy</a>.
+    </p>
+  </section>
+
+  <!-- 7 -->
+  <section>
+    <h2><span class="num">7</span> Third-Party Services</h2>
+    <p>
+      When you download content, you interact directly with the third-party website or platform
+      that hosts the media (e.g. YouTube, Twitter/X, TikTok). That interaction is subject to
+      <strong>their</strong> privacy policies, not ours. Tubly Downloader has no affiliation with
+      those platforms.
+    </p>
+    <p>
+      The open-source <a href="https://github.com/yt-dlp/yt-dlp" target="_blank" rel="noopener">yt-dlp</a>
+      engine is used under the Unlicense. It does not transmit data to its developers.
+    </p>
+  </section>
+
+  <!-- 8 -->
+  <section>
+    <h2><span class="num">8</span> Children's Privacy</h2>
+    <p>
+      Tubly Downloader is not directed at children under the age of 13. We do not knowingly
+      collect any personal information from children. Since no personal data is collected from
+      any user, no special risk exists; however, parents and guardians should supervise content
+      downloaded by minors.
+    </p>
+  </section>
+
+  <!-- 9 -->
+  <section>
+    <h2><span class="num">9</span> Data Security</h2>
+    <p>
+      Because all data is stored exclusively on your device and nothing is transmitted to external
+      servers, the security of your data depends on your device's security (lock screen, encryption,
+      etc.). We recommend keeping your device's operating system up to date.
+    </p>
+  </section>
+
+  <!-- 10 -->
+  <section>
+    <h2><span class="num">10</span> Your Rights</h2>
+    <p>Since we do not collect personal data, there is nothing for us to access, rectify, export, or delete on your behalf. You have full control over all locally stored data:</p>
+    <ul>
+      <li><strong>Clear history:</strong> Use the History screen within the app.</li>
+      <li><strong>Delete cookies:</strong> Use the Cookie Manager within the app's settings.</li>
+      <li><strong>Delete all app data:</strong> Android Settings → Apps → Tubly Downloader → Clear Data.</li>
+      <li><strong>Remove downloaded files:</strong> Delete them from your Downloads folder like any other file.</li>
+    </ul>
+  </section>
+
+  <!-- 11 -->
+  <section>
+    <h2><span class="num">11</span> Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, the "Effective Date" at the
+      top of this page will be revised. We encourage you to review this page periodically. Continued
+      use of the app after any changes constitutes acceptance of the updated policy.
+    </p>
+  </section>
+
+  <!-- 12 -->
+  <section>
+    <h2><span class="num">12</span> Contact Us</h2>
+    <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
+    <div class="card">
+      <p>
+        <strong>Tubly Downloader Support</strong><br />
+        Email: <a href="mailto:support.tubly@gmail.com">support.tubly@gmail.com</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>Tubly Downloader</strong> &mdash; Privacy Policy</p>
+  <p style="margin-top:6px;">Effective June 9, 2026 &nbsp;|&nbsp; Android App &nbsp;|&nbsp; All data stays on your device.</p>
+</footer>
+
+</body>
+</html>
